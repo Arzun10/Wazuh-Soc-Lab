@@ -19,6 +19,7 @@ ssh fakeuser@127.0.0.1
 
 Generated multiple failed authentication attempts using a non-existent username.
 Step 2: Investigate Linux Authentication Logs
+<img width="1870" height="424" alt="linux-ssh-failed-login" src="https://github.com/user-attachments/assets/36d6074b-e165-4ced-a72c-29083dadb35e" />
 
 Command used:
 
@@ -40,6 +41,9 @@ Alert Level 	5
 Events Found 	4
 Description 	SSH login attempt using a non-existent user
 Investigation Conclusion
+<img width="1914" height="827" alt="wazuh-alerts-rule-5710" src="https://github.com/user-attachments/assets/4662c03d-db96-41bb-a31a-8fbd764cc28a" />
+
+
 
 Wazuh successfully detected the failed SSH login attempts using rule 5710.
 
